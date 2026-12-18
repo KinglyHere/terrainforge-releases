@@ -8,8 +8,10 @@ provided as proprietary freeware for personal, non-commercial, and community
 use to create custom terrain maps and Sites for the game Dirt Town.
 
 2. RESTRICTIONS
-- The source code of TerrainForge remains private and proprietary; no license
-  to access, copy, modify, or redistribute the source code is granted herein.
+- The source code of TerrainForge is proprietary and made source-available for
+  public viewing and personal inspection only; all rights are reserved, and no
+  license to copy, modify, redistribute, or reuse the source code is granted
+  herein.
 - You may not sell, rent, lease, sublicense, or commercially redistribute
   the Software, nor bundle it in paid products or commercial services, without
   prior written permission from the copyright holder.
