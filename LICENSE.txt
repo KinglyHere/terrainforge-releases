@@ -1,0 +1,35 @@
+TerrainForge End-User Software License Agreement (Freeware Public Beta)
+Copyright (c) 2026 TerrainForge Author. All Rights Reserved.
+
+1. GRANT OF LICENSE
+TerrainForge (including the compiled Windows executable, bundled runtime
+libraries, documentation, and brand assets, collectively the "Software") is
+provided as proprietary freeware for personal, non-commercial, and community
+use to create custom terrain maps and Sites for the game Dirt Town.
+
+2. RESTRICTIONS
+- The source code of TerrainForge remains private and proprietary; no license
+  to access, copy, modify, or redistribute the source code is granted herein.
+- You may not sell, rent, lease, sublicense, or commercially redistribute
+  the Software, nor bundle it in paid products or commercial services, without
+  prior written permission from the copyright holder.
+- You may not reverse-engineer, decompile, or disassemble the Software except
+  to the extent expressly permitted by applicable law or required by the
+  licenses of dynamically linked third-party open-source components.
+- Unauthorized redistribution or re-hosting of modified builds is prohibited.
+
+3. THIRD-PARTY OPEN-SOURCE COMPONENTS & GEODATA
+The Software dynamically links Qt / PySide6 under the GNU Lesser General
+Public License v3.0 (LGPL-3.0-only) and bundles additional open-source
+libraries listed in THIRD_PARTY_LICENSES.txt. Your rights regarding those
+third-party components are governed by their respective licenses.
+Online imagery, elevation datasets, and vector map data fetched by the
+Software remain subject to each data provider's terms and attributions
+(see THIRD_PARTY_LICENSES.txt and Help -> About TerrainForge).
+
+4. NO WARRANTY / AS-IS DISCLAIMER
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE, AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHOR OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES, OR OTHER
+LIABILITY ARISING FROM OR IN CONNECTION WITH THE USE OF THE SOFTWARE.
