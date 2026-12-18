@@ -63,5 +63,4 @@ If you encounter a bug or export issue during the Public Beta, please open an is
 ## License & Attributions
 
 - **License:** TerrainForge is proprietary freeware for personal and community *Dirt Town* map creation (see `LICENSE.txt`).
-- **Source Code:** [KinglyHere/terrainforge](https://github.com/KinglyHere/terrainforge) *(Source-Available / All Rights Reserved for public viewing and personal inspection only).*
 - **Third-Party Open-Source Software & Geodata:** Uses Qt/PySide6 (LGPL-3.0-only, dynamically linked in `_internal/`), GDAL/Rasterio, PROJ/PyProj, PyVista/VTK, OpenCV, NumPy, SciPy, and Pillow, alongside OpenStreetMap (ODbL), USGS 3DEP, Geoscience Australia (CC BY 4.0), Copernicus DEM GLO-30, AWS Terrarium, and Esri World Imagery. See `THIRD_PARTY_LICENSES.txt` for full notices.
